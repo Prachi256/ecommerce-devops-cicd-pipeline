@@ -2,7 +2,7 @@ let cartCount = 0;
 
 const productContainer = document.getElementById("products");
 
-fetch("http://localhost:5000/api/products")
+fetch("http://localhost:5001/api/products")
     .then(response => response.json())
     .then(products => {
         console.log("Products received:", products);
