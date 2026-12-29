@@ -22,5 +22,12 @@ pipeline {
                 sh '.venv/bin/python -m pytest -v'
             }
         }
+        stage('Build Docker Images') {
+            steps {
+                sh 'docker build -t shopease-backend:${BUILD_NUMBER} -t shopease-backend:latest ./backend'
+                sh 'docker build -t shopease-frontend:${BUILD_NUMBER} -t shopease-frontend:latest ./frontend'
+            }
+        }
+
     }
 }
