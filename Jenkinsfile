@@ -62,6 +62,7 @@ pipeline {
 
                         docker push "$DOCKERHUB_USER/shopease-frontend:${BUILD_NUMBER}"
                         docker push "$DOCKERHUB_USER/shopease-frontend:latest"
+                  '''
                 }
             }
         }
