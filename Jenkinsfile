@@ -57,12 +57,11 @@ pipeline {
                         docker tag shopease-frontend:latest \
                             "$DOCKERHUB_USER/shopease-frontend:latest"
 
-                        docker push "$DOCKERHUB_USER/shopease-backend:${BUILD_NUMBER}"
-                        docker push "$DOCKERHUB_USER/shopease-backend:latest"
+                        docker push jprachi/shopease-backend:${BUILD_NUMBER}"
+                        docker push jprachi/shopease-backend:latest"
 
-                        docker push "$DOCKERHUB_USER/shopease-frontend:${BUILD_NUMBER}"
-                        docker push "$DOCKERHUB_USER/shopease-frontend:latest"
-                    '''
+                        docker push jprachi/shopease-frontend:${BUILD_NUMBER}"
+                        docker push jprachi/shopease-frontend:latest"
                 }
             }
         }
